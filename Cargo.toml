@@ -1,0 +1,28 @@
+[package]
+name = "testing-web-applications"
+version = "0.1.0"
+edition = "2024"
+description = "Пример E2E-тестирования browser через Rust и Playhard"
+
+
+[dependencies]
+
+# Playhard раздел
+playhard = "0.1.1"
+playhard-automation = "0.1.1"
+playhard-cdp = "0.1.1"
+playhard-launcher = "0.1.1"
+
+# Tokio раздел
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+# Log раздел
+log = "0.4"
+env_logger = "0.10"
+
+# Serde
+serde = { version = "1.0", features = ["derive"] }
+
+# Srumn
+strum = { version = "0.26", features = ["derive"] }
+strum_macros = "0.26"
